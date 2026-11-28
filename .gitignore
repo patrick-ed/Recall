@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.build/
+legacy-macos-swift/build/
+legacy-macos-swift/.build/

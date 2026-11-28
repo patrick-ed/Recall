@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Welcome to Recall",
+    "cards": [
+      ["How do I reveal the answer?", "Press **Space** or **Enter**."],
+      ["How do I grade myself?", "Press **1** Again · **2** Hard · **3** Good · **4** Easy.\nSpace / Enter also means *Good*."],
+      ["How do I add cards?", "Press **Ctrl+N** (⌘N on Mac), or use **Add Card** on a deck."],
+      ["Can I format text?", "Yes — **bold**, *italic*, `code` and [links](https://en.wikipedia.org/wiki/Spaced_repetition) using Markdown."],
+      ["How do I undo an answer?", "Press **Ctrl+Z** (⌘Z on Mac) while studying."],
+      ["How do I import cards?", "**Ctrl+Shift+I** imports tab- or comma-separated text, including Anki *Notes in Plain Text* exports."],
+      ["How do I move my cards to another computer?", "**File → Back Up Collection…** then **File → Restore From Backup…** on the other machine."],
+      ["How do I edit the current card?", "Press **E** while studying."]
+    ]
+  },
+  {
+    "name": "World Capitals",
+    "cards": [
+      ["What is the capital of **France**?", "Paris"],
+      ["What is the capital of **Japan**?", "Tokyo"],
+      ["What is the capital of **Brazil**?", "Brasília"],
+      ["What is the capital of **Canada**?", "Ottawa"],
+      ["What is the capital of **Australia**?", "Canberra"],
+      ["What is the capital of **Kenya**?", "Nairobi"],
+      ["What is the capital of **Egypt**?", "Cairo"],
+      ["What is the capital of **Germany**?", "Berlin"],
+      ["What is the capital of **Argentina**?", "Buenos Aires"],
+      ["What is the capital of **South Korea**?", "Seoul"],
+      ["What is the capital of **Turkey**?", "Ankara"],
+      ["What is the capital of **Norway**?", "Oslo"],
+      ["What is the capital of **Peru**?", "Lima"],
+      ["What is the capital of **Vietnam**?", "Hanoi"],
+      ["What is the capital of **New Zealand**?", "Wellington"]
+    ]
+  }
+]

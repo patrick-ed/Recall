@@ -1,0 +1,23 @@
+#separator:tab
+#html:true
+How many half-lives to reach steady state (or to eliminate a drug)?	About **4–5 half-lives** (~94–97%).
+Formula for a loading dose?	**LD = Vd × Cp(target) ÷ F**<br>(adjust for salt factor S if needed).
+Relationship between clearance, Vd and half-life?	**t½ = 0.693 × Vd ÷ CL**<br>CL = k × Vd (k = elimination rate constant).
+Cockcroft–Gault equation (SI units)?	**CrCl (mL/min) = (140 − age) × weight (kg) × F ÷ SCr (µmol/L)**<br>F = **1.23 male**, **1.04 female**.<br>Use for DOACs and narrow-therapeutic-index drugs (BNF).
+Which body weight in Cockcroft–Gault?	Generally **actual body weight**; for obese patients (or extremes), consider **ideal/adjusted body weight** per local guidance.<br>DOACs: use **actual** body weight (BNF).
+Name three drugs with zero-order (saturable) kinetics at therapeutic doses.	**Phenytoin**, **ethanol**, high-dose **aspirin** (salicylate).<br>Small dose increases → disproportionate rises in level.
+Phenytoin: target range and why low albumin matters?	**10–20 mg/L** (total).<br>Highly protein-bound — with **low albumin** (or renal failure) free fraction rises, so a 'normal' total level may be toxic. Correct level or measure free phenytoin.
+Signs of phenytoin toxicity?	**Nystagmus**, **ataxia**, slurred speech, diplopia, confusion.<br>Long-term: gingival hyperplasia, hirsutism, coarse facies, osteomalacia, folate deficiency.
+Define bioavailability (F).	The **fraction of an administered dose reaching the systemic circulation unchanged**. IV = 1 (100%).
+Drugs with high first-pass metabolism?	**GTN** (given sublingually), **propranolol**, **morphine**, lidocaine, verapamil, levodopa.
+Major enzyme (CYP) inducers?	**Carbamazepine, phenytoin, phenobarbital, rifampicin, St John's wort**, chronic alcohol, **smoking** (CYP1A2), efavirenz, modafinil.<br>Effect develops over **~2–3 weeks**.
+Major enzyme (CYP) inhibitors?	**Clarithromycin/erythromycin**, azole antifungals (**ketoconazole, itraconazole, fluconazole**), **ritonavir**, **grapefruit juice**, **amiodarone**, **ciprofloxacin**, diltiazem/verapamil, cimetidine, fluoxetine/paroxetine (CYP2D6).<br>Effect is **rapid** (days).
+Gentamicin (once-daily) — what is monitored and why?	**Trough/pre-dose levels** (e.g. **under 1 mg/L**, or per nomogram such as Hartford/Urban–Craig) and **renal function**.<br>Toxicity: **nephrotoxicity** and **ototoxicity** (vestibular/cochlear, may be irreversible).
+Vancomycin: monitoring and infusion reaction?	**Pre-dose (trough) levels**, typically **10–15 mg/L** (15–20 for serious infections — local guidance), plus renal function.<br>Rapid infusion → **vancomycin infusion reaction ('red man syndrome')** — infuse slowly (≤10 mg/min).
+How much drug is in a 1% w/v solution?	**1 g in 100 mL = 10 mg/mL**.
+Adrenaline 1 in 1000 — what concentration?	**1 mg/mL** (1 g in 1000 mL).<br>(1 in 10,000 = 100 micrograms/mL.)<br>Anaphylaxis IM adult dose: **500 micrograms = 0.5 mL of 1 in 1000**.
+IV drip rate formula?	**Drops/min = volume (mL) × drop factor (drops/mL) ÷ time (min)**.<br>Standard giving set: 20 drops/mL (blood set: 15).
+Worked example: 1 L sodium chloride 0.9% over 8 hours with a 20 drops/mL set?	1000 × 20 ÷ 480 = **≈42 drops/min**.<br>(Rate = 125 mL/hour.)
+How much sodium chloride is in 500 mL of 0.9% w/v?	0.9 g/100 mL × 5 = **4.5 g**.
+Converting oral morphine to subcutaneous morphine/diamorphine?	• Oral morphine → **SC morphine**: **divide by 2**<br>• Oral morphine → **SC diamorphine**: **divide by 3**<br>(Check palliative care guidance; reduce for incomplete cross-tolerance when switching opioid.)
+Converting oral morphine to oral oxycodone?	Oral oxycodone is ~**1.5×** as potent as oral morphine (BNF) → **divide morphine dose by 1.5** (many local guides use ÷2 for safety).
